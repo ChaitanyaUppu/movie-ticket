@@ -1,0 +1,84 @@
+# =========================
+
+# Maven
+
+# =========================
+
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+
+# Java
+
+# =========================
+
+*.class
+
+# =========================
+
+# IDE files
+
+# =========================
+
+# IntelliJ
+
+.idea/
+*.iml
+
+# VS Code
+
+.vscode/
+
+# Eclipse
+
+.project
+.classpath
+.settings/
+
+# =========================
+
+# OS files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Logs & temp
+
+# =========================
+
+*.log
+*.tmp
+*.swp
+
+# =========================
+
+# Environment / secrets
+
+# =========================
+
+.env
+
+# =========================
+
+# Build artifacts
+
+# =========================
+
+*.jar
+*.war
+*.ear
+
+# =========================
+
+# Optional: database config (if sensitive)
+
+# =========================
+
+# Uncomment if your db.properties has passwords
+
+# src/main/resources/db.properties
